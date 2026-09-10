@@ -1,0 +1,37 @@
+title: UK and Ireland Speech
+description: >-
+  Serving the UK and Ireland Speech Science & Speech Technology Community
+url: "" # e.g. "https://ukispeech.github.io"
+baseurl: "" # e.g. "/ukis" if hosted at username.github.io/ukis
+
+# Theme
+remote_theme: "jekyll/minima@v2.5.1"
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-remote-theme
+
+# Navigation links (order matters)
+header_pages:
+  - index.md
+  - events.md
+  - committee.md
+  - mailing-list.md
+  - research-centres.md
+  - code-of-conduct.md
+
+# Social links (shown in footer by minima)
+twitter_username: ukispeech
+
+# Build settings
+markdown: kramdown
+permalink: /:title/
+
+# Don't include these in the build
+exclude:
+  - vendor/
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - ukis.inf.ed.ac.uk
