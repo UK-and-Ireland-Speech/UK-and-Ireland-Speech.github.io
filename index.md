@@ -6,7 +6,7 @@ permalink: /
 
 We are now on Twitter [@ukispeech](https://twitter.com/ukispeech) and YouTube [@UKISpeech](https://www.youtube.com/@UKISpeech).
 
-## Save the data UKIS 2027, University of Glasgow
+## Save the date UKIS 2027, University of Glasgow
 
 We are delighted to announce that University of Glasgow will host the UKIS Workshop from 30th June to 1st July 2027. Please save these dates in your calendar. Further details a will be shared via the [UKIS 2027 website](https://sites.google.com/view/ukis2027/home) in the New Year. We hope to see you in Glasgow!
 
