@@ -6,6 +6,10 @@ permalink: /
 
 We are now on Twitter [@ukispeech](https://twitter.com/ukispeech) and YouTube [@UKISpeech](https://www.youtube.com/@UKISpeech).
 
+## Save the data UKIS 2027, University of Glasgow
+
+We are delighted to announce that University of Glasgow will host the UKIS Workshop from 30th June to 1st July 2027. Please save these dates in your calendar. Further details a will be shared via the [UKIS 2027 website](https://sites.google.com/view/ukis2027/home) in the New Year. We hope to see you in Glasgow!
+
 ## June 2026: UKIS Workshop and Tutorial at King's College London
 
 King’s College London will host the UKIS Workshop on 22nd and 23rd June 2026. The abstract deadline has now passed. More information is available on the dedicated website [here](https://sites.google.com/view/ukis2026/home). UKIS 2026 is organised by the [Voice and Speech Processing for Health Lab](https://www.kcl.ac.uk/research/voice-and-speech-processing-for-health) and the [NIHR Maudsley Biomedical Research Centre (BRC)](https://www.maudsleybrc.nihr.ac.uk/) at King's College London.
